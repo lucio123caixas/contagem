@@ -1,0 +1,11 @@
+{
+  "name": "Contagem 123 Caixas",
+  "short_name": "Contagem",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6ead6",
+  "theme_color": "#111111",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
